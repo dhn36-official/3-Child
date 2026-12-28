@@ -1,8 +1,8 @@
 ﻿# Child
 
-File cài app máy trẻ. Bản 1.9. Tên hiện Child.
+File cai app may tre. Ban 1.10. Ten hien Child.
 
-Các file cùng một bản universal. SHA256 `AF521937162D14D521DCBC893A7A57DA5A204B7B4F43BDD8D3508EEB7F494AE0`. Dung lượng `146637` byte.
+Cac file cung mot ban universal. SHA256 `87B8D80E3A401ADF580665D75CDDEA4997C14958B3BB2FD6FBA3D8D5CF5C9EA8`. Dung luong `148478` byte.
 
 - [Child.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child.apk)
 - [Child-universal.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-universal.apk)
@@ -12,12 +12,12 @@ Các file cùng một bản universal. SHA256 `AF521937162D14D521DCBC893A7A57DA5
 - [Child-box.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-box.apk)
 - [Child-pc.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-pc.apk)
 
-Trên tivi, mở Downloader và gõ mã `7905620`. Mã đó tải Child-tv.apk.
+Tren tivi, mo Downloader va go ma `7905620`. Ma do tai Child-tv.apk.
 
-Bật tivi không còn đứng màn mật khẩu. Mật khẩu chỉ hỏi khi bố mẹ mở Child để vào cài đặt. Mở Child một lần thì máy nối lại để web Khóa ngay và Mở khóa có hiệu lực.
+Loi nhan tu bo me hien tren tivi ca khi may chua co quyen hien tren ung dung khac. Bat tivi khong con dung man mat khau. Mat khau chi hoi khi bo me mo Child de vao cai dat. Mo Child mot lan thi may noi lai de web Khoa ngay va Mo khoa co hieu luc.
 
-Điện thoại, máy tính bảng, Android TV và hộp Android cài trực tiếp. Máy tính Windows chạy qua máy ảo Android.
+Dien thoai, may tinh bang, Android TV va hop Android cai truc tiep. May tinh Windows chay qua may ao Android.
 
-Trang bố mẹ: https://child.n1.io.vn
+Trang bo me: https://child.n1.io.vn
 
-Source và khóa không nằm trong kho này. Kho này chỉ giữ file cài.
+Source va khoa khong nam trong kho nay. Kho nay chi giu file cai.
