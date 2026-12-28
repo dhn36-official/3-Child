@@ -1,8 +1,8 @@
-# Child
+﻿# Child
 
-File cài app máy trẻ. Bản 1.8. Tên hiện Child.
+File cài app máy trẻ. Bản 1.9. Tên hiện Child.
 
-Các file cùng một bản universal. SHA256 `B9EFCAEA10B579B1141117C9F456EED43C1A988F8CAE27F6C68200EF803C0B46`. Dung lượng `229166` byte.
+Các file cùng một bản universal. SHA256 `AF521937162D14D521DCBC893A7A57DA5A204B7B4F43BDD8D3508EEB7F494AE0`. Dung lượng `146637` byte.
 
 - [Child.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child.apk)
 - [Child-universal.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-universal.apk)
@@ -14,7 +14,7 @@ Các file cùng một bản universal. SHA256 `B9EFCAEA10B579B1141117C9F456EED43
 
 Trên tivi, mở Downloader và gõ mã `7905620`. Mã đó tải Child-tv.apk.
 
-Bật tivi không còn đứng màn mật khẩu. Mật khẩu chỉ hỏi khi bố mẹ mở Child để vào cài đặt. Trên web, Mở khóa và Khóa ngay cần tivi còn nối. Bản 1.8 giữ kết nối khi Child không còn ở trước màn hình.
+Bật tivi không còn đứng màn mật khẩu. Mật khẩu chỉ hỏi khi bố mẹ mở Child để vào cài đặt. Mở Child một lần thì máy nối lại để web Khóa ngay và Mở khóa có hiệu lực.
 
 Điện thoại, máy tính bảng, Android TV và hộp Android cài trực tiếp. Máy tính Windows chạy qua máy ảo Android.
 
