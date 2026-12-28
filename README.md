@@ -1,8 +1,8 @@
 ﻿# Child
 
-File cài app máy trẻ. Bản 1.5. Tên hiện Child.
+File cài app máy trẻ. Bản 1.6. Tên hiện Child.
 
-Các file cùng một bản universal. SHA256 `BF4D23370C70824313016DC6118EAC6FE9C822B84EF63F1AF0F72C18C3EDE924`.
+Các file cùng một bản universal. SHA256 `7C3D83DB7E1717771BA76DA39DC9468602379002187F8B327DDFD997D0EC9BDC`. Dung lượng `145205` byte.
 
 - [Child.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child.apk)
 - [Child-universal.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-universal.apk)
@@ -12,9 +12,9 @@ Các file cùng một bản universal. SHA256 `BF4D23370C70824313016DC6118EAC6FE
 - [Child-box.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-box.apk)
 - [Child-pc.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-pc.apk)
 
-Điện thoại, máy tính bảng, Android TV và hộp Android cài trực tiếp. Máy tính Windows chạy qua máy ảo Android.
+Trên tivi, mở Downloader và gõ mã `7905620`. Mã đó tải Child-tv.apk.
 
-Trên Downloader của tivi: dán link file, không dán trang GitHub.
+Điện thoại, máy tính bảng, Android TV và hộp Android cài trực tiếp. Máy tính Windows chạy qua máy ảo Android.
 
 Trang bố mẹ: https://child.n1.io.vn
 
