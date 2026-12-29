@@ -1,33 +1,65 @@
-# Kho file cai
+# 3-Child
 
-Kho nay chi giu file cai va ban ke de lay file cai va cap nhat tu dong. Khong giu source. Khong giu khoa.
+File cai. So do tu cap nhat khi thu muc hoac file doi.
 
-## Cau truc
+```
+3-Child/
++-- apps/
+|   \-- child/
+|       +-- android-box/
+|       |   +-- 1.0/
+|       |   |   \-- Child-box.apk
+|       |   +-- 1.1/
+|       |   |   \-- Child-box.apk
+|       |   \-- 1.10/
+|       |       \-- Child-box.apk
+|       +-- android-phone/
+|       |   +-- 1.0/
+|       |   |   \-- Child-phone.apk
+|       |   +-- 1.1/
+|       |   |   \-- Child-phone.apk
+|       |   \-- 1.10/
+|       |       \-- Child-phone.apk
+|       +-- android-tablet/
+|       |   +-- 1.0/
+|       |   |   \-- Child-tablet.apk
+|       |   +-- 1.1/
+|       |   |   \-- Child-tablet.apk
+|       |   \-- 1.10/
+|       |       \-- Child-tablet.apk
+|       +-- android-tv/
+|       |   +-- 1.0/
+|       |   |   \-- Child-tv.apk
+|       |   +-- 1.1/
+|       |   |   \-- Child-tv.apk
+|       |   \-- 1.10/
+|       |       \-- Child-tv.apk
+|       +-- android-universal/
+|       |   +-- 1.0/
+|       |   |   \-- Child-universal.apk
+|       |   +-- 1.1/
+|       |   |   \-- Child-universal.apk
+|       |   \-- 1.10/
+|       |       \-- Child-universal.apk
+|       +-- ios/
+|       |   \-- README.md
+|       +-- ipados/
+|       |   \-- README.md
+|       +-- macos/
+|       |   \-- README.md
+|       +-- windows/
+|       |   +-- 1.0/
+|       |   |   \-- Child-pc.apk
+|       |   +-- 1.1/
+|       |   |   \-- Child-pc.apk
+|       |   \-- 1.10/
+|       |       \-- Child-pc.apk
+|       +-- app.json
+|       \-- latest.json
++-- catalog.json
++-- Child-tv.apk
+\-- README.md
+```
 
-- `catalog.json` — danh sach du an
-- `apps/{du-an}/app.json` — ten du an va he dieu hanh
-- `apps/{du-an}/latest.json` — ban dang phat, dung de cap nhat tu dong
-- `apps/{du-an}/{he-dieu-hanh}/{ban}/` — file cai cua dung ban do
-
-He dieu hanh: `android-phone`, `android-tablet`, `android-tv`, `android-box`, `android-universal`, `windows`, `macos`, `ios`, `ipados`.
-
-Du an moi them thu muc `apps/{id}`. Ban moi them thu muc so ban. Khong de file cai lung tung o goc kho.
-
-File goc chi giu khi mot link cu da phat hanh va khong doi duoc. File do la ban dang phat, khong phai cho luu moi ban.
-
-## Du an trong kho
-
-- `child` — Child. Ban dang phat: `apps/child/latest.json`
-
-## Child
-
-Ma Downloader tivi `7905620` van tai file goc:
-
-https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-tv.apk
-
-Chi `Child-tv.apk` o goc kho, vi ma Downloader cu khong doi dich duoc. Cac goi khac nam trong `apps/child/`.
-
-Ban thap hon ban dang phat van duoc luu theo so ban, nhung khong thay file goc, de may da cai ban cao hon khong bi ha ban.
-
+Tivi: ma Downloader `7905620` tai `Child-tv.apk`.
 Cap nhat tu dong doc `apps/child/latest.json`.
-
