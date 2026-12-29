@@ -4,10 +4,10 @@
     "source":  "Child-v1.1",
     "platform":  "android-box",
     "version":  "1.1",
-    "versionCode":  14,
+    "versionCode":  15,
     "file":  "Child-box.apk",
-    "bytes":  306818,
-    "sha256":  "963697d343d8d6a80ce4833cffc04dfa5743c33f369612fab633a12e274f6d21",
+    "bytes":  306884,
+    "sha256":  "e39d5e8fc72c800a78d438f6b54edf27cf2d5f41b787304b552c458d51887aa5",
     "force_update":  true,
     "url":  "https://raw.githubusercontent.com/dhn36-official/3-Child/main/apps/child/android-box/1.1/Child-box.apk"
 }
