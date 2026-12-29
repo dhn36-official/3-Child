@@ -4,10 +4,10 @@
     "source":  "Child-v1.0",
     "platform":  "android-tv",
     "version":  "1.0",
-    "versionCode":  14,
+    "versionCode":  15,
     "file":  "Child-tv.apk",
-    "bytes":  149762,
-    "sha256":  "8609e8bd1a9da9dbd3446973194695d0c77c5bd5acced7893e8df2de0ba18da9",
+    "bytes":  149715,
+    "sha256":  "7f9e42ecffe4ff99f60c7d57c53fb2c148988a3194b25c1e9f33f3d2df3c6347",
     "force_update":  true,
     "url":  "https://raw.githubusercontent.com/dhn36-official/3-Child/main/apps/child/android-tv/1.0/Child-tv.apk"
 }
