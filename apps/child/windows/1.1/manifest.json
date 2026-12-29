@@ -4,10 +4,10 @@
     "source":  "Child-v1.1",
     "platform":  "windows",
     "version":  "1.1",
-    "versionCode":  15,
+    "versionCode":  16,
     "file":  "Child-pc.apk",
-    "bytes":  306884,
-    "sha256":  "e39d5e8fc72c800a78d438f6b54edf27cf2d5f41b787304b552c458d51887aa5",
+    "bytes":  307209,
+    "sha256":  "1dfb71cd13e1f62b7805f181e52560c99c37fe74182ffff470b8881c6f53af0a",
     "force_update":  true,
     "url":  "https://raw.githubusercontent.com/dhn36-official/3-Child/main/apps/child/windows/1.1/Child-pc.apk",
     "note":  "Windows chay goi Android qua may ao. Chua co file cai Windows rieng."
