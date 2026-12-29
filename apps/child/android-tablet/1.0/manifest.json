@@ -4,10 +4,10 @@
     "source":  "Child-v1.0",
     "platform":  "android-tablet",
     "version":  "1.0",
-    "versionCode":  15,
+    "versionCode":  16,
     "file":  "Child-tablet.apk",
-    "bytes":  149715,
-    "sha256":  "7f9e42ecffe4ff99f60c7d57c53fb2c148988a3194b25c1e9f33f3d2df3c6347",
+    "bytes":  149711,
+    "sha256":  "e1195bd7ece3ef29fb0746d3b4a95a9c3d617e16a56ad63f03c50470fcf39561",
     "force_update":  true,
     "url":  "https://raw.githubusercontent.com/dhn36-official/3-Child/main/apps/child/android-tablet/1.0/Child-tablet.apk"
 }
