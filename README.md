@@ -1,23 +1,33 @@
-# Child
+# Kho file cai
 
-File cài app máy trẻ. Bản 1.10. Tên hiện Child.
+Kho nay chi giu file cai va ban ke de lay file cai va cap nhat tu dong. Khong giu source. Khong giu khoa.
 
-Các file cùng một bản universal. SHA256 `87B8D80E3A401ADF580665D75CDDEA4997C14958B3BB2FD6FBA3D8D5CF5C9EA8`. Dung lượng `148478` byte.
+## Cau truc
 
-- [Child.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child.apk)
-- [Child-universal.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-universal.apk)
-- [Child-phone.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-phone.apk)
-- [Child-tablet.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-tablet.apk)
-- [Child-tv.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-tv.apk)
-- [Child-box.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-box.apk)
-- [Child-pc.apk](https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-pc.apk)
+- `catalog.json` — danh sach du an
+- `apps/{du-an}/app.json` — ten du an va he dieu hanh
+- `apps/{du-an}/latest.json` — ban dang phat, dung de cap nhat tu dong
+- `apps/{du-an}/{he-dieu-hanh}/{ban}/` — file cai cua dung ban do
 
-Trên tivi, mở Downloader và gõ mã `7905620`. Mã đó tải Child-tv.apk.
+He dieu hanh: `android-phone`, `android-tablet`, `android-tv`, `android-box`, `android-universal`, `windows`, `macos`, `ios`, `ipados`.
 
-Lời nhắn từ bố mẹ hiện trên tivi cả khi máy chưa có quyền hiện trên ứng dụng khác. Bật tivi không còn đứng màn mật khẩu. Mật khẩu chỉ hỏi khi bố mẹ mở Child để vào cài đặt. Mở Child một lần thì máy nối lại để web Khóa ngay và Mở khóa có hiệu lực.
+Du an moi them thu muc `apps/{id}`. Ban moi them thu muc so ban. Khong de file cai lung tung o goc kho.
 
-Điện thoại, máy tính bảng, Android TV và hộp Android cài trực tiếp. Máy tính Windows chạy qua máy ảo Android.
+File goc chi giu khi mot link cu da phat hanh va khong doi duoc. File do la ban dang phat, khong phai cho luu moi ban.
 
-Trang bố mẹ: https://child.n1.io.vn
+## Du an trong kho
 
-Source và khóa không nằm trong kho này. Kho này chỉ giữ file cài.
+- `child` — Child. Ban dang phat: `apps/child/latest.json`
+
+## Child
+
+Ma Downloader tivi `7905620` van tai file goc:
+
+https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-tv.apk
+
+File goc `Child.apk`, `Child-phone.apk`, `Child-tablet.apk`, `Child-tv.apk`, `Child-box.apk`, `Child-pc.apk`, `Child-universal.apk` la ban Child dang phat. Ban khac nam trong `apps/child/`.
+
+Ban thap hon ban dang phat van duoc luu theo so ban, nhung khong thay file goc, de may da cai ban cao hon khong bi ha ban.
+
+Cap nhat tu dong doc `apps/child/latest.json`.
+

@@ -1,0 +1,12 @@
+{
+    "schema":  1,
+    "purpose":  "Kho file cai va cap nhat. Moi du an mot thu muc apps/{id}. Moi he dieu hanh mot thu muc. Moi ban mot thu muc.",
+    "apps":  [
+                 {
+                     "id":  "child",
+                     "name":  "Child",
+                     "path":  "apps/child",
+                     "latest":  "apps/child/latest.json"
+                 }
+             ]
+}
