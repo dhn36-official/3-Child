@@ -25,7 +25,7 @@ Ma Downloader tivi `7905620` van tai file goc:
 
 https://raw.githubusercontent.com/dhn36-official/3-Child/main/Child-tv.apk
 
-File goc `Child.apk`, `Child-phone.apk`, `Child-tablet.apk`, `Child-tv.apk`, `Child-box.apk`, `Child-pc.apk`, `Child-universal.apk` la ban Child dang phat. Ban khac nam trong `apps/child/`.
+Chi `Child-tv.apk` o goc kho, vi ma Downloader cu khong doi dich duoc. Cac goi khac nam trong `apps/child/`.
 
 Ban thap hon ban dang phat van duoc luu theo so ban, nhung khong thay file goc, de may da cai ban cao hon khong bi ha ban.
 
