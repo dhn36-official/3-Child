@@ -4,10 +4,10 @@
     "source":  "Child-v1.1",
     "platform":  "android-universal",
     "version":  "1.1",
-    "versionCode":  36,
+    "versionCode":  37,
     "file":  "Child-universal.apk",
-    "bytes":  844667,
-    "sha256":  "7c5ca944fdea519d33e009fe348e6d591cea6a72d5979156d9aa2d4472a27995",
+    "bytes":  844658,
+    "sha256":  "ca32beb82a6f9d23c1c8157f3732a3088621569c4beb0ba674917d94e24f8342",
     "force_update":  true,
     "url":  "https://raw.githubusercontent.com/dhn36-official/3-Child/main/apps/child/android-universal/1.1/Child-universal.apk"
 }
